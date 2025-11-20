@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+	<meta http-equiv="Cache-Control" content="no-store">
+
+	<meta name="description" content="Proyecto CRUD Asíncrono">
+	<meta name="author" content="Sergio Ruiz Martínez">
+
+	<link rel="shortcut icon" href="imagenes/icon.png" />
+
+	<title>Menú</title>
+
+	<!-- biblioteca de "iconos" -->
+	<link href="ficheros/all.css" rel="stylesheet">
+
+	<!-- estilo de "menú" -->
+	<link href="ficheros/estilo_menu.css" rel="stylesheet">
+
+	<!-- estilo de "formularios" -->
+	<link href="ficheros/formularios.css" rel="stylesheet">
+
+	<!-- estilo de "tablas" -->
+	<link href="ficheros/tablas.css" rel="stylesheet">
+
+	<!-- librería jQuery -->
+	<!-- librería que utilizo para utilizar tecnología ASÍNCRONA -> AJAX -->
+	<script src="ficheros/jquery-3.3.1.js"></script>
+	<script src="ficheros/codigo.js"></script>
+</head>
+
+<body id="body" onload="resalto(1);">
+	<!-- **************************** CABECERA ************************************************ -->
+	<!-- **************************** CABECERA ************************************************ -->
+	<header>
+
+		<div class="BarraNavegar">
+			<!-- Imagen de la barra -->
+			<div id="cabecera">
+				<i class="fas fa-users fa-2x"></i>
+			</div>
+			<!-- icono -->
+			<div class="Opcion_menu_icono">
+				<i class="fas fa-bars fa-lg"></i>
+			</div>
+
+			<!-- alineados a la izquierda -->
+			<nav class="Grupo_opciones">
+				<label id="1" class="label" onclick="resalto(1);location.reload();" onmousemove="resalto2(1);"
+					onmouseout="resalto3(1);">Inicio</label>
+
+				<label id="2" class="label" onclick="resalto(2); cargo_trozo('trozos/HTML_Alta_Usuario.php','codc');"
+					onmousemove="resalto2(2);" onmouseout="resalto3(2);">Alta</label>
+
+				<label id="3" class="label"
+					onclick="resalto(3); cargo_trozo('trozos/HTML_Consulta_Baja_Usuario.php','codc');"
+					onmousemove="resalto2(3);" onmouseout="resalto3(3);">Consulta/Baja</label>
+
+				<label id="4" class="label" onclick="resalto(4); cargo_trozo('trozos/HTML_Listado_Usuario.php','');"
+					onmousemove="resalto2(4);" onmouseout="resalto3(4);">Listados</label>
+
+				<label id="5" class="label"
+					onclick="resalto(5); cargo_trozo('trozos/HTML_Consulta_Usuario.php','codc');"
+					onmousemove="resalto2(5);" onmouseout="resalto3(5);">Consulta</label>
+
+				<label id="6" class="label"
+					onclick="resalto(6); cargo_trozo('trozos/HTML_Modifica_Usuario.php','codc');"
+					onmousemove="resalto2(6);" onmouseout="resalto3(6);">Modificar</label>
+			</nav>
+		</div>
+	</header>
+	<!-- **************************** CUERPO ************************************************ -->
+	<!-- **************************** CUERPO ************************************************ -->
+	<div id="contenedor" class="contenedor">
+		<div id="cajapagina" class="contenedor2">
+			<div class="contenedor3">
+
+				<img id="L1" src="imagenes/ALTA1.png" onmouseover="cambio_imagen1('L1','imagenes/ALTA2.png');"
+					onmouseout="cambio_imagen2('L1','imagenes/ALTA1.png');"
+					onclick="resalto(2); cargo_trozo('trozos/HTML_Alta_Usuario.php','codc');">
+				</img>
+
+				<img id="L2" src="imagenes/CON-BAJA1.png" onmouseover="cambio_imagen1('L2','imagenes/CON-BAJA2.png');"
+					onmouseout="cambio_imagen2('L2','imagenes/CON-BAJA1.png');"
+					onclick="resalto(3); cargo_trozo('trozos/HTML_Consulta_Baja_Usuario.php','codc');">
+				</img>
+
+				<img id="L3" src="imagenes/LISTADO1.png" onmouseover="cambio_imagen1('L3','imagenes/LISTADO2.png');"
+					onmouseout="cambio_imagen2('L3','imagenes/LISTADO1.png');"
+					onclick="resalto(4); cargo_trozo('trozos/HTML_Listado_Usuario.php','');">
+				</img>
+
+				<img id="L4" src="imagenes/CONSULTA1.png" onmouseover="cambio_imagen1('L4','imagenes/CONSULTA2.png');"
+					onmouseout="cambio_imagen2('L4','imagenes/CONSULTA1.png');"
+					onclick="resalto(5); cargo_trozo('trozos/HTML_Consulta_Usuario.php','codc');">
+				</img>
+
+				<img id="L5" src="imagenes/MODIFICA1.png" onmouseover="cambio_imagen1('L5','imagenes/MODIFICA2.png');"
+					onmouseout="cambio_imagen2('L5','imagenes/MODIFICA1.png');"
+					onclick="resalto(6);cargo_trozo('trozos/HTML_Modifica_Usuario.php','codc');">
+				</img>
+			</div>
+		</div>
+	</div>
+	<!-- **************************** FOOTER ************************************************ -->
+	<!-- **************************** FOOTER ************************************************ -->
+	<footer class="footer">
+		<img id="estrella" src="imagenes/estrella.gif" height="40" width="40" style="visibility:hidden;"/>
+	</footer>
+
+</body>
+
+</html>
+
+
+<script type="text/javascript">
+	//*****************************************************************
+	function visualizo_menu() {
+		var opciones_menu = document.querySelectorAll('.Grupo_opciones');
+		opciones_menu.forEach(nav => { nav.classList.toggle('Navbar_ToggleShow'); });
+	}
+
+	document.querySelector('.Opcion_menu_icono').addEventListener('click', visualizo_menu);
+
+</script>

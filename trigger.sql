@@ -1,0 +1,12 @@
+﻿DELIMITER $$
+
+CREATE TRIGGER bloqueadoseliminar
+AFTER DELETE ON bloqueados
+FOR EACH ROW
+BEGIN
+    UPDATE tabla3
+    SET BLOQUEO = 0
+    WHERE CODC = OLD.CODC;
+END$$
+
+DELIMITER ;

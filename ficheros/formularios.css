@@ -1,0 +1,332 @@
+/*************************** MONITOR  GRANDE ***********************************/
+/*************************** MONITOR  GRANDE ***********************************/
+/*************************** MONITOR  GRANDE ***********************************/
+/*************************** MONITOR  GRANDE ***********************************/
+.contenedor-formulario
+{
+	padding-top: 10px;
+	padding-right: 20px;
+	padding-bottom: 10px;
+	padding-left: 30px;
+	margin:20px;
+		
+	border: solid 1px blue;   
+	font-family: Arial, Helvetica;
+	border-radius: 8px;
+ }
+ 
+ .form-group
+{
+   display: flex;
+   flex-direction: row;
+   border: 0px solid orange;
+}
+ 
+ .form-group label
+{
+	width: 100px;
+	height: 25px;
+	font-weight: bold;
+	font-size: 16px;
+	text-align: right;
+	margin-top: 6px;
+	border: solid 0px red;
+}
+
+.form-group .input-control
+{
+	margin-bottom: 10px;
+	margin-right: 8px;
+	margin-left: 3px;
+	height: 25px;
+	
+	font-family: Helvetica;
+	font-size: 16px;
+	text-transform: uppercase;  
+}
+
+.form-group .div-control
+{
+	margin-bottom: 10px;
+	margin-right: 8px;
+	margin-left: 4px;
+	
+	text-align: center;
+	
+	height: 25px;
+	
+	background-color:Lavender;
+	border: solid 1px blue;	
+	border-radius: 4px;
+	
+	width: 100%;
+}
+
+#info2
+{
+	margin-top:5px;
+	margin-left:10px;
+	
+	text-align: center;
+	
+	height: 25px;
+	
+	background-color:Lavender;
+	border: solid 1px blue;	
+	border-radius: 4px;
+	
+	width: 40%;
+}
+
+.input-control
+{
+	text-transform: uppercase;  
+}
+
+.input-control:focus
+{
+	background-color:#F6CEF5;
+}
+ 
+.boton
+{
+  background-color: DodgerBlue; 
+  border: none; 
+  color: white; 
+  padding: 15px;
+  margin-top:10px;
+  margin-right:10px;
+  margin-left:5px;
+  font-size: 16px; 
+  cursor: pointer; 
+  /* redondeado */
+  border-radius: 8px;
+}
+
+.boton:hover
+{
+  background-color: RoyalBlue;
+}
+
+.boton:disabled 
+{
+  background-color: red;
+  cursor: not-allowed;
+}
+
+ .leyenda
+ {
+ 	font-weight: bold;
+	font-size: 22px;
+	font-family: Helvetica;
+	color: brown;
+ }
+ 
+#img1
+{
+	width: 80px;
+	height: 80px;
+	border: 1px solid blue;
+	margin-left:105px;
+	margin-bottom:3px;
+	border-radius: 8px;
+ }
+ 
+ #centro
+{
+	border: solid 0px blue;
+	text-align:left;
+}
+ 
+#criterio1
+{
+	cursor:pointer;
+	width:150px;
+	height:31px;
+	font-size: 18px;
+	font-family: calibri;
+	margin-right:15px;
+	border-radius: 8px;
+}
+
+#provincia
+{
+	cursor:pointer;
+	width:150px;
+	height:31px;
+	font-size: 18px;
+	font-family: calibri;	
+	margin-bottom:8px;
+	border-radius: 8px;
+}
+
+#provincia2
+{
+	cursor:pointer;
+	width:150px;
+	height:31px;
+	font-size: 18px;
+	font-family: calibri;	
+	margin-bottom:0px;
+	border-radius: 8px;
+}
+
+#c1,#c2
+{
+	display:inline-block;
+	border: solid 0px red;
+	width:80px;
+	text-align:right;
+}
+
+#boton5,#boton6
+{
+	margin-left:0px;
+} 
+
+#imagen
+{
+	padding-bottom: 10px; 	
+} 
+
+#banterior
+{
+	width:50px;
+	height:30px;
+	cursor:pointer;
+}
+
+#bsiguiente
+{
+	width:50px;
+	height:30px;
+	cursor:pointer;
+	
+}
+/**************************** TAMAÑO TABLET ************************************/
+/**************************** TAMAÑO TABLET ************************************/
+/**************************** TAMAÑO TABLET ************************************/
+/**************************** TAMAÑO TABLET ************************************/
+@media (max-width: 1000px)
+{
+	
+.contenedor-formulario
+{
+	border: solid 1px green;
+}
+
+.form-group .input-control
+{
+	font-size: 16px; 
+	/*background-color: yellow;*/
+}
+
+.form-group label
+{
+	text-align: right;
+	font-size: 16px; 
+}  
+
+
+}
+
+
+/**************************** TAMAÑO MÓVIL ************************************/
+/**************************** TAMAÑO MÓVIL ************************************/
+/**************************** TAMAÑO MÓVIL ************************************/
+/**************************** TAMAÑO MÓVIL ************************************/
+@media (max-width: 780px)
+{
+	
+.contenedor-formulario
+{
+	border: solid 1px fuchsia;   
+	padding: 20px;
+	margin:0px;
+	width:90%;
+}
+
+.form-group
+ {
+	 flex-direction: column;
+ }
+		   
+.form-group .input-control
+{
+	margin-left: 0px;
+	margin-bottom: 10px;
+	margin-top: 5px;
+	min-width: 95%;
+	font-size: 14px; 
+	background-color: initial;
+}
+
+.form-group .div-control
+{
+	margin-left: 0px;
+	margin-bottom: 10px;
+	margin-top: 5px;
+	font-size: 14px; 
+}
+
+.form-group label
+{
+	text-align: left;
+	margin-top: 0px;
+	height: 15px;
+	font-size: 14px; 
+	font-weight: normal;
+}   
+
+.input-control:focus
+{
+	  background-color:#F6CEF5;
+}
+
+.boton
+{
+  margin-right:0px;
+  margin-left:0px;
+  font-size: 14px; 
+}
+
+#img1
+{
+	 margin-left:0px;
+ }
+
+#provincia
+{
+	 margin-top:6px;
+}
+
+.contenedor-formulario
+{
+	margin:10px 0px 10px 0px;
+}
+
+#banterior,#bsiguiente
+{
+	margin-bottom:15px;
+}
+
+#boton5,#boton6
+{
+	margin-top: 0px;
+	margin-right: 0px;
+	margin-bottom: 8px;
+	width: 100%;
+}
+
+#centro
+{
+	width:100%;
+}	
+
+#info2
+{
+	width:100%;
+}
+}
+
+ 
